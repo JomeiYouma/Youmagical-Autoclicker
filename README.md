@@ -2,7 +2,7 @@
 
 **A powerful and flexible automation tool for Windows** - Automate mouse clicks, keyboard inputs, and complex action sequences with ease.
 
-Created by **Youma**
+Created by **Youma**. Personal project; this repository hosts the packaged Windows build only (the source code is not published here).
 
 ---
 
@@ -183,6 +183,13 @@ Check the **"Advanced Mode"** checkbox at the top of the window.
 4. **Test intervals**: Start with longer intervals and decrease gradually
 5. **Pick position carefully**: Use the 3-second countdown to position your cursor precisely
 6. **Combine modes**: Use Record Editor to capture actions, then add them to Complex Timeline
+
+---
+
+## 🧱 Built With
+
+- Python 3.14 and PySide6 (Qt) for the interface
+- Packaged as a single Windows executable with PyInstaller
 
 ---
 
